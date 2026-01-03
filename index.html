@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ninja Hattori | Professional Page</title>
+
+<style>
+body{
+    margin:0;
+    font-family:"Segoe UI",sans-serif;
+    background:linear-gradient(135deg,#0f172a,#020617);
+    color:#e5e7eb;
+}
+
+header{
+    padding:20px 40px;
+    background:rgba(0,0,0,0.4);
+    font-size:24px;
+    font-weight:600;
+    letter-spacing:1px;
+}
+
+#toggle{
+    display:none;
+}
+
+.container{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-height:90vh;
+    gap:60px;
+    padding:40px;
+}
+
+.content{
+    max-width:450px;
+    transition:all 0.8s ease;
+}
+
+.content h1{
+    font-size:42px;
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.content p{
+    font-size:18px;
+    line-height:1.6;
+    color:#cbd5f5;
+}
+
+#toggle:checked ~ .container .content{
+    opacity:0;
+    transform:translateX(-40px);
+}
+
+.image-box{
+    background-color: transparent;
+}
+
+.image-box img{
+    height: 417px;
+    width:367px;
+    border-radius:16px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.6);
+    animation:float 4s infinite ease-in-out;
+    transition:opacity 1s ease;
+    
+}
+
+#toggle:checked ~ .container .image-box img{
+    opacity:0;
+}
+
+@keyframes float{
+    0%{transform:translateY(0)}
+    50%{transform:translateY(-20px)}
+    100%{transform:translateY(0)}
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:14px 28px;
+    background:linear-gradient(90deg,#22c55e,#4ade80);
+    color:#020617;
+    font-size:16px;
+    font-weight:600;
+    border-radius:30px;
+    cursor:pointer;
+    text-decoration:none;
+    transition:transform 0.3s ease;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+.dialogue{
+    margin-top:40px;
+    text-align:center;
+    animation:fadeUp 1.5s ease;
+}
+
+.dialogue div{
+    font-size:20px;
+    margin:6px 0;
+    letter-spacing:1px;
+}
+
+.dialogue .line1{
+    color:#facc15;
+    font-weight:600;
+}
+
+.dialogue .line2{
+    color:#a5b4fc;
+    font-style:italic;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    font-size:14px;
+    color:#94a3b8;
+    background:rgba(0,0,0,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+Ninja Hattori
+</header>
+
+<input type="checkbox" id="toggle">
+
+<div class="container">
+
+<div class="content">
+<h1>Ninja Hattori</h1>
+<p>
+Ninja Hattori is a legendary ninja known for his speed, intelligence, and kindness.
+He protects his friends and solves problems with courage and wisdom.
+</p>
+
+<label for="toggle" class="btn">Toggle View</label>
+
+<div class="dialogue">
+<div class="line1">Mein Ninja Hattori aa Gaya Hu</div>
+<div class="line2">Ding Ding !</div>
+</div>
+</div>
+
+<div class="image-box">
+<img src="Picture2.png" alt="Ninja Hattori">
+</div>
+
+</div>
+
+<footer>
+© 2026 | HTML & CSS Only
+</footer>
+
+</body>
+</html>
